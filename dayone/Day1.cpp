@@ -7,7 +7,7 @@
 
 using namespace std;
 
-ifstream in("input.txt");
+ifstream in("../inputs/input.txt");
 long long sort_part_one(const unordered_map<int, int>& freq);
 long long sort_part_two(const unordered_map<int, int>& freq);
 

@@ -1,5 +1,5 @@
 # Puzzle Input
-dayone/input.txt
+inputs/
 
 # Visual Studio workspace files
 .vs/
@@ -7,7 +7,7 @@ dayone/input.txt
 *.user
 *.userosscache
 *.sln.docstates
-
+	
 # Visual C++ build output
 [Dd]ebug/
 [Rr]elease/
