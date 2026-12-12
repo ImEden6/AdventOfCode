@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dayten.vcxproj" Id="de12fb57-1c11-449c-bd49-f4cdd304d7f9" />
+</Solution>
